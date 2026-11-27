@@ -8,7 +8,7 @@ This section showcases selected executive-level presentations and business consu
 
 An anonymised consulting presentation proposing improvements to public-sector revenue administration through direct bank lodgment, information technology support, automated collection monitoring, and improved revenue reconciliation processes.
 
-**Key areas demonstrated**
+**Key Areas Demonstrated**
 - Business problem analysis and solution development
 - Revenue collection and reconciliation processes
 - Enterprise IT solution planning
@@ -16,9 +16,9 @@ An anonymised consulting presentation proposing improvements to public-sector re
 - Business process improvement
 - Executive and stakeholder communication
 
-**Presentation files**
+**Presentation Files**
 
-- [View PDF version](Revenue Collection Automation Portfolio Sample.pdf)
-- [Download PowerPoint version](Revenue Collection Automation Portfolio Sample.pptx)
+- [View PDF Version](Revenue%20Collection%20Automation%20Portfolio%20Sample.pdf)
+- [Download PowerPoint Version](Revenue%20Collection%20Automation%20Portfolio%20Sample.pptx)
 
-**Portfolio note:** This is an anonymised sample prepared for professional portfolio demonstration. Client-specific information has been generalised.
+**Portfolio Note:** This is an anonymised sample prepared for professional portfolio demonstration. Client-specific information has been generalised.
