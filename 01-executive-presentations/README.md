@@ -18,7 +18,7 @@ An anonymised consulting presentation proposing improvements to public-sector re
 
 **Presentation files**
 
-- [View PDF version](Revenue_Collection_Automation_Portfolio_Sample.pdf)
-- [Download PowerPoint version](Revenue_Collection_Automation_Portfolio_Sample.pptx)
+- [View PDF version](Revenue Collection Automation Portfolio Sample.pdf)
+- [Download PowerPoint version](Revenue Collection Automation Portfolio Sample.pptx)
 
 **Portfolio note:** This is an anonymised sample prepared for professional portfolio demonstration. Client-specific information has been generalised.
