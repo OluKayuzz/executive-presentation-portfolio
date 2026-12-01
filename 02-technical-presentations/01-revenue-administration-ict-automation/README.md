@@ -1,8 +1,4 @@
-# Technical Presentations
-
-This section showcases selected technical consulting and project presentations demonstrating experience in enterprise IT solutions, business process automation, system design, and technology-enabled service delivery.
-
-## 1. Government Revenue Administration and ICT Automation
+# Government Revenue Administration and ICT Automation
 
 A historical government revenue administration project focused on applying ICT to improve tax administration, revenue collection, transaction monitoring, and operational efficiency.
 
