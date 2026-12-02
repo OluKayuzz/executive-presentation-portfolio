@@ -25,6 +25,22 @@ Consulting proposals, business process reviews, project plans, and solution reco
 ### 4. Data Visualization
 Dashboards, analytical reporting, business intelligence, and visual storytelling.
 
+## Selected Portfolio Samples
+
+### Executive Presentations
+- Revenue Collection Automation
+
+### Technical Presentations
+- Revenue Administration and ICT Automation
+- Electronic Vehicle Registration and Revenue Monitoring System
+- Electronic Revenue Monitoring and Collections Training
+
+### Business & Project Proposals
+- IT Department Strategy and Service Delivery
+- Member-Focused Website Redesign and Digital Redevelopment Proposal
+
+See the individual category folders for presentation files and project details.
+
 ## Professional Strengths
 
 - Executive and stakeholder communication
