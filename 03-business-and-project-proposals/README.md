@@ -20,3 +20,9 @@ An anonymised business and technical proposal for redesigning and redeveloping a
 - [View PowerPoint Presentation](02-member-digital-redevelopment-proposal/Anonymised_Member_Digital_Redevelopment_Proposal.pptx)
 - [View PDF Presentation](02-member-digital-redevelopment-proposal/Anonymised_Member_Digital_Redevelopment_Proposal.pdf)
 - [Project Details](02-member-digital-redevelopment-proposal/README.md)
+
+### 03. Pharmacy Management & Stock Alert System Proposal
+
+An anonymised client-facing proposal for a computerized pharmacy management solution, covering inventory control, stock and expiry alerts, transaction processing, reporting, infrastructure requirements, implementation planning, and commercial structure.
+
+**Files:** [PowerPoint](03-pharmacy-management-system-proposal/Anonymised_Pharmacy_Management_System_Proposal.pptx) | [PDF](03-pharmacy-management-system-proposal/Anonymised_Pharmacy_Management_System_Proposal.pdf)
