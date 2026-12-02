@@ -38,6 +38,7 @@ Dashboards, analytical reporting, business intelligence, and visual storytelling
 ### Business & Project Proposals
 - IT Department Strategy and Service Delivery
 - Member-Focused Website Redesign and Digital Redevelopment Proposal
+- Pharmacy Management & Stock Alert System Proposal
 
 See the individual category folders for presentation files and project details.
 
