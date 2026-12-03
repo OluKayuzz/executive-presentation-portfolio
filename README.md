@@ -28,17 +28,17 @@ Dashboards, analytical reporting, business intelligence, and visual storytelling
 ## Selected Portfolio Samples
 
 ### Executive Presentations
-- Revenue Collection Automation
+- [Revenue Collection Automation](./01-executive-presentations/)
 
 ### Technical Presentations
-- Revenue Administration and ICT Automation
-- Electronic Vehicle Registration and Revenue Monitoring System
-- Electronic Revenue Monitoring and Collections Training
+- [Revenue Administration and ICT Automation](./02-technical-presentations/)
+- [Electronic Vehicle Registration and Revenue Monitoring System](./02-technical-presentations/)
+- [Electronic Revenue Monitoring and Collections Training](./02-technical-presentations/)
 
 ### Business & Project Proposals
-- IT Department Strategy and Service Delivery
-- Member-Focused Website Redesign and Digital Redevelopment Proposal
-- Pharmacy Management & Stock Alert System Proposal
+- [IT Department Strategy and Service Delivery](./03-business-and-project-proposals/)
+- [Member-Focused Website Redesign and Digital Redevelopment Proposal](./03-business-and-project-proposals/)
+- [Pharmacy Management & Stock Alert System Proposal](./03-business-and-project-proposals/)
 
 ### Data Visualization
 - [Revenue Collection Performance and Reconciliation Dashboard](./04-data-visualization/Revenue-Collection-Performance-and-Reconciliation-Dashboard/)
