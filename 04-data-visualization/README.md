@@ -6,4 +6,4 @@ Examples of dashboards, business intelligence presentations, analytical reportin
 
 An illustrative executive dashboard demonstrating revenue collection performance, target attainment, monthly collection trends, payment-channel distribution, reconciliation exceptions, and management action priorities. The presentation uses fictional data to demonstrate analytical reporting and executive-level data visualization.
 
-[View Presentation Files](./Revenue-Collection-Performance-and-Reconciliation-Dashboard/)
+[View Presentation Files](./01-Revenue-Collection-Performance-and-Reconciliation-Dashboard/)
